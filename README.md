@@ -111,12 +111,12 @@ Email Me 👉 ✉️ surajnirala9006@gmail.com For Collaboration/Project or Anyt
 
 <div align="center" >
 
-<!-- just img -->
+<!-- just img 
 <img src="https://cdn.jsdelivr.net/gh/surajkumar071/surajkumar071/assets/images/man.png" width="250" height="250" />
-
-<!-- programming tool icon -->
+-->
+<!-- programming tool icon
 <img src="https://skillicons.dev/icons?i=ps,ai,pr,twitter,mongodb,instagram,git,github" /><br>
-
+ -->
 
 <!-- ########################################## ########################################## -->
 <img width="200%" src="https://cdn.jsdelivr.net/gh/surajkumar071/surajkumar071/assets/images/hr.gif" />
